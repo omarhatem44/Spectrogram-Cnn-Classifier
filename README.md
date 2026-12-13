@@ -106,13 +106,10 @@ Predictions saved to: model/test_predictions.csv
 
 ---
 
-## 📬 Contact
+## 👤 Author
 
-**Author**: Omar Hatem Mohamed 
-
-**Linkedin**: www.linkedin.com/in/omar-ellaban-355ba4369
-
-**Email**: omarhatemmoahemd@gmail.com
+**Omar Hatem Mohamed** · Machine Learning Engineer  
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed) · oellaban03@gmail.com
 
 ---
 
